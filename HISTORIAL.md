@@ -14,6 +14,11 @@ Lista de carruseles ya publicados o programados, para no repetir temas.
 - 2 dic 2026: Tu prima de diciembre: cuánto te toca (salario × días ÷ 360) y qué hacer con ella
 - 4 dic 2026: ¿Te robaron el celular? 5 pasos para la primera hora
 
+## Semana 3 (carruseles para revisión en Metricool, 10:00 hora de Bogotá; imágenes en carruseles/semana-03, generadas con tools/gen_s3.py)
+- 7 dic 2026: Activa la verificación en dos pasos (WhatsApp, Google, Instagram/Facebook, TikTok, Apple)
+- 9 dic 2026: Cómo hacer capturas de pantalla en cualquier dispositivo (Windows, Mac, Android, iPhone + grabar pantalla)
+- 11 dic 2026: 2 % mensual no es 24 % al año: tasa mensual vs efectiva anual (EA)
+
 ## Calendario fijo (definido el 18 nov 2026 con los mejores horarios de Metricool)
 - Carruseles: lunes, miércoles y viernes a las 10:00 (Instagram, Facebook, TikTok).
 - Reels: martes, jueves y sábado a las 18:00 (Instagram, Facebook, TikTok) y el mismo video como Short de YouTube a las 16:00.
@@ -32,3 +37,7 @@ Guiones en reels/guiones-pendientes.md; no hay nada programado en Metricool para
 - 3 dic 2026: Lo que te cuesta el 4x1000 y la cuenta exenta (350 UVT) — pendiente
 - 5 dic 2026: 1 de cada 10 PIN es 1234 — pendiente
 (Revisado el 26 nov 2026: saldo de 22 créditos; se renuevan el 16 dic 2026.)
+- 8 dic 2026: 4 horas de celular al día = 2 meses al año — pendiente
+- 10 dic 2026: Pagar $50.000 más en la tarjeta te ahorra 10 meses — pendiente
+- 12 dic 2026: Reto de las 52 semanas ($1.378.000) — pendiente
+(Revisado el 3 dic 2026: saldo de 22 créditos; se renuevan el 16 dic 2026.)

@@ -139,3 +139,87 @@ Texto para redes:
 > #ciberseguridad #contraseñas #seguridad #celular #tecnologia #colombia #atajodigital
 
 Short de YouTube: "1 de cada 10 PIN es 1234 #shorts" · categoría SCIENCE_TECHNOLOGY.
+
+---
+
+# Semana 3 (7 – 12 dic 2026)
+Escritos el 3 dic 2026. Saldo de vidIQ: 22 créditos (no alcanza para ningún reel; renovación el 16 dic 2026). No hay nada programado en Metricool para estas fechas.
+Los guiones 05 (regla del 72), 06 (15 GB), 07 (4x1000) y 08 (PIN 1234) no dependen de la fecha y siguen sirviendo cuando haya créditos.
+
+## Reel 09 · martes 8 dic 2026
+**Tema:** 4 horas al día en el celular = 2 meses al año
+**Cálculos (propios):** 4 h × 365 = 1.460 h ÷ 24 = 60,8 días ≈ 2 meses. En 10 años: 14.600 h ÷ 8.760 h por año ≈ 1,7 años. Bajar 1 hora diaria: 365 h ≈ 15 días al año.
+**Nota en pantalla:** "Ejemplo ilustrativo: 4 horas al día."
+
+Guion (8 líneas):
+1. Si usas el celular 4 horas al día, le das 2 meses completos al año.
+2. 4 horas por 365 días son 1.460 horas.
+3. Divididas entre 24, son casi 61 días, día y noche, sin parar.
+4. En 10 años, eso suma casi un año y ocho meses.
+5. Y bajar solo una hora diaria te devuelve 15 días al año.
+6. Mira tu número real: en iPhone, Ajustes, Tiempo en pantalla.
+7. En Android, Ajustes, Bienestar digital. Ahí puedes poner límites por app.
+8. Guárdalo y dime en los comentarios cuántas horas te salieron.
+
+Escenas sugeridas (tools/lib.py): S_lines gancho "4 h al día" / "= 2 meses al año" → S_stat "4 h × 365" "1.460 h" → S_stat "÷ 24" "≈61 días" → S_stat "En 10 años" "≈1,7 años" → S_stat "−1 h diaria" "+15 días" → S_lines "iPhone" "Ajustes › Tiempo en pantalla" → S_lines "Android" "Ajustes › Bienestar digital" → S_cta.
+
+Texto para redes:
+> 4 horas al día en el celular = casi 61 días al año. (Ejemplo ilustrativo.)
+> 4 × 365 = 1.460 horas. Bajar una sola hora diaria te devuelve 15 días.
+> Revisa tu tiempo real en Tiempo en pantalla (iPhone) o Bienestar digital (Android) y cuéntame cuánto te dio.
+> #tiempodepantalla #productividad #celular #bienestardigital #habitos #colombia #atajodigital
+
+Short de YouTube: "4 horas de celular al día = 2 meses al año #shorts" · categoría SCIENCE_TECHNOLOGY.
+
+---
+
+## Reel 10 · jueves 10 dic 2026
+**Tema:** Pagar $50.000 más al mes en la tarjeta te ahorra 10 meses
+**Cálculos (propios, cuota fija, interés compuesto mensual):** deuda $2.000.000 al 2 % mensual. n = −ln(1 − r·P/A) ÷ ln(1 + r). Cuota $100.000 → 25,8 meses ≈ 26, total pagado ≈ $2.580.000. Cuota $150.000 → 15,7 meses ≈ 16, total ≈ $2.349.000. Diferencia ≈ $230.000 y 10 meses.
+**Nota en pantalla:** "Valores de ejemplo. Sin cuota de manejo ni seguros."
+
+Guion (8 líneas):
+1. Pagar 50 mil pesos más al mes en tu tarjeta te ahorra 10 meses de deuda.
+2. Ejemplo: debes 2 millones con un interés del 2 % mensual.
+3. Si abonas 100 mil al mes, terminas en unos 26 meses.
+4. Y en total pagas cerca de 2 millones 580 mil.
+5. Si abonas 150 mil, terminas en unos 16 meses.
+6. Pagas cerca de 2 millones 350 mil: te ahorras unos 230 mil pesos.
+7. Si te llega la prima, abonar a capital es de lo más rentable que puedes hacer.
+8. Guárdalo y haz la cuenta con tu propia tarjeta.
+
+Escenas sugeridas: S_lines gancho "+$50.000 al mes" / "= 10 meses menos" → S_stat "Deuda" "$2.000.000" "al 2 % mensual" → barras 26 meses vs 16 meses → S_stat "Cuota $100.000" "≈$2.580.000" → S_stat "Cuota $150.000" "≈$2.350.000" → S_stat "Te ahorras" "≈$230.000" → S_tips (1 Abona a capital, 2 Usa la prima) → S_cta.
+
+Texto para redes:
+> Con una deuda de $2.000.000 al 2 % mensual, pasar de abonar $100.000 a $150.000 te ahorra unos 10 meses y cerca de $230.000. (Valores de ejemplo, sin cuota de manejo ni seguros.)
+> Cada peso extra va a capital y deja de generar intereses.
+> Haz la cuenta con tu tarjeta. Guárdalo y compártelo.
+> #tarjetadecredito #deudas #finanzaspersonales #prima #ahorro #colombia #atajodigital
+
+Short de YouTube: "Paga $50.000 más y sales 10 meses antes de la deuda #shorts" · categoría EDUCATION.
+
+---
+
+## Reel 11 · sábado 12 dic 2026
+**Tema:** El reto de las 52 semanas: $1.378.000 empezando con $1.000
+**Cálculos (propios):** 1.000 + 2.000 + … + 52.000 = 1.000 × (52 × 53 ÷ 2) = $1.378.000. Promedio: $26.500 por semana.
+**Nota en pantalla:** "Valores de ejemplo."
+
+Guion (7 líneas):
+1. Empieza con mil pesos y termina el año con 1 millón 378 mil.
+2. Es el reto de las 52 semanas: cada semana ahorras mil pesos más.
+3. Semana 1: mil. Semana 2: dos mil. Semana 52: cincuenta y dos mil.
+4. Sumadas, dan 1 millón 378 mil pesos. En promedio, 26.500 por semana.
+5. Truco: hazlo al revés. Empieza por 52 mil cuando te llegue la prima.
+6. Así las semanas difíciles de fin de año te toca ahorrar menos.
+7. Guárdalo y empieza en enero. Compártelo con quien se anima contigo.
+
+Escenas sugeridas: S_lines gancho "$1.000" / "→ $1.378.000" → S_stat "Cada semana" "+$1.000" → escalera de barras semana 1, 2, 26, 52 → S_stat "Total" "$1.378.000" → S_stat "Promedio" "$26.500/semana" → S_lines "Al revés" "empieza con $52.000" → S_cta.
+
+Texto para redes:
+> Reto de las 52 semanas: ahorra $1.000 la semana 1, $2.000 la semana 2… y $52.000 la última. Total: $1.378.000. (Valores de ejemplo.)
+> Truco: hazlo al revés y empieza por $52.000 cuando te llegue la prima.
+> Guárdalo, empieza en enero y etiqueta a quien lo hace contigo.
+> #reto52semanas #ahorro #finanzaspersonales #metas2027 #dinero #colombia #atajodigital
+
+Short de YouTube: "Reto de 52 semanas: $1.378.000 empezando con $1.000 #shorts" · categoría EDUCATION.
