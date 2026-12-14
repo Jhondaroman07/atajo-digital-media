@@ -41,3 +41,8 @@ Guiones en reels/guiones-pendientes.md; no hay nada programado en Metricool para
 - 10 dic 2026: Pagar $50.000 más en la tarjeta te ahorra 10 meses — pendiente
 - 12 dic 2026: Reto de las 52 semanas ($1.378.000) — pendiente
 (Revisado el 3 dic 2026: saldo de 22 créditos; se renuevan el 16 dic 2026.)
+
+## Semana 4 (ejecución del 14 dic 2026)
+- Programados en Metricool (10:00, IG + FB + TikTok): 21 dic c10 Capturas de pantalla en cualquier dispositivo; 23 dic c12 8 atajos de Google Chrome (tools/gen_s4.py, imágenes en carruseles/semana-04 y carruseles/jpg).
+- Análisis semanal: analisis/2026-12-14.md.
+- Sin acceso a la carpeta del PC en esta ejecución: no se produjo la noticia del miércoles 16 (queda el reel de texto de Excel) ni se actualizó HISTORIAL.md del PC.
